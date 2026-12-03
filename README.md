@@ -1,7 +1,5 @@
 ## Hello there! I'm Randolf
 
-💻 **Computer Science Student | Aspiring Data Engineer**
-
 I'm a Computer Science student passionate about building software, working with data, and exploring the intersection of data engineering and artificial intelligence.
 
 Currently focused on strengthening my Python and SQL foundations while building practical projects.
@@ -27,13 +25,6 @@ Currently focused on strengthening my Python and SQL foundations while building 
 **Databases & Data Engineering**
 
 ![Data](https://skillicons.dev/icons?i=postgres,mysql)
-
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rvndolf&show_icons=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rvndolf&layout=compact&theme=transparent)
-
 
 ### 📫 Connect With Me
 
