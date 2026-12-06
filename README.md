@@ -8,5 +8,6 @@ I'm a Computer Science student passionate about building software, working with 
 - Docker/Containerization
 
 ### 🛠️ Tech Stack
-![Languages](https://skillicons.dev/icons?i=python,js,c)
-![Data](https://skillicons.dev/icons?i=postgres,mysql)
+![Languages](https://skillicons.dev/icons?i=python,js,c,ts)
+![Frameworks & Database](https://skillicons.dev/icons?i=react,postgresql)
+![Query Language](https://skillicons.dev/icons?i=mysql)
