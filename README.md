@@ -2,7 +2,7 @@
 
 I'm a Computer Science student passionate about building software, working with data, and exploring the intersection of data engineering and artificial intelligence.
 
-### Currently Learning!
+### Currently Mastering!
 - ETL Fundamentals
 - Python (Pandas, NumPy, Matplotlib)
   
