@@ -4,9 +4,8 @@ I'm a Computer Science student passionate about building software, working with 
 
 ### Currently Learning!
 - ETL Fundamentals
-- Python (Pandas)
-- Docker/Containerization
-
+- Python (Pandas, NumPy, Matplotlib)
+  
 ### 🛠️ Tech Stack
 ![Languages](https://skillicons.dev/icons?i=python,js,c,ts)
 ![Frameworks & Database](https://skillicons.dev/icons?i=react,postgresql)
